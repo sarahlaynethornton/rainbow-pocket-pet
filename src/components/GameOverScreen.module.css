@@ -1,0 +1,53 @@
+.screen {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(45, 27, 78, 0.85);
+  padding: 1rem;
+}
+
+.card {
+  max-width: 320px;
+  padding: 1.5rem;
+  border-radius: 20px;
+  background: var(--rainbow-gradient);
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+.title {
+  margin: 0 0 0.75rem;
+  font-size: 1.5rem;
+  text-shadow: 2px 2px 0 var(--text-stroke);
+}
+
+.text {
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  text-shadow: 1px 1px 0 var(--text-stroke);
+}
+
+.ghost {
+  margin: 0 auto 1rem;
+  display: block;
+}
+
+.btn {
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--violet);
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}

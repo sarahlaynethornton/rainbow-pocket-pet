@@ -1,0 +1,46 @@
+:root {
+  --pink: #ff3eb5;
+  --blue: #00b4ff;
+  --lime: #7cff00;
+  --violet: #9b5cff;
+  --yellow: #ffe600;
+  --aqua: #00ffd5;
+  --orange: #ff8c00;
+
+  --rainbow-gradient: linear-gradient(
+    135deg,
+    var(--pink),
+    var(--orange),
+    var(--yellow),
+    var(--lime),
+    var(--aqua),
+    var(--blue),
+    var(--violet)
+  );
+
+  --holo-gradient: linear-gradient(
+    135deg,
+    var(--pink) 0%,
+    var(--yellow) 25%,
+    var(--aqua) 50%,
+    var(--blue) 75%,
+    var(--violet) 100%
+  );
+
+  --font: "Fredoka", system-ui, sans-serif;
+  --device-width: 320px;
+  --lcd-bg: #1a0a2e;
+  --text-stroke: #2d1b4e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-ok: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    --motion-ok: 1;
+  }
+}

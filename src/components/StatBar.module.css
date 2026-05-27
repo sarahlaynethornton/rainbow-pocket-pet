@@ -1,0 +1,51 @@
+.row {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr 2rem;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+}
+
+.label {
+  font-weight: 600;
+  text-shadow: 1px 1px 0 var(--text-stroke);
+  white-space: nowrap;
+}
+
+.track {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--holo-gradient);
+  background-size: 200% 100%;
+  animation: barShimmer 3s linear infinite;
+  transition: width 0.35s ease;
+}
+
+.value {
+  text-align: right;
+  font-weight: 600;
+  text-shadow: 1px 1px 0 var(--text-stroke);
+}
+
+@keyframes barShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fill {
+    animation: none;
+  }
+}

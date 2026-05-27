@@ -1,0 +1,23 @@
+.subtitle {
+  margin: 0;
+  font-size: 0.95rem;
+  text-align: center;
+  text-shadow:
+    1px 1px 0 var(--text-stroke),
+    0 0 20px rgba(255, 62, 181, 0.5);
+}
+
+.soundToggle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  text-shadow: 1px 1px 0 var(--text-stroke);
+}
+
+.soundToggle input {
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--pink);
+}
